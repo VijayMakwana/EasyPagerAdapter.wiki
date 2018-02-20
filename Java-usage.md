@@ -56,14 +56,14 @@
   new EasyPagerAdapter(mPageList)
           .map(ImageModel.class, R.layout.item_view_pager_image, BR.item)
           .map(PersonDetail.class,
-                  R.layout.item_view_pager_person_detail,
-                  BR.person, new PagerCallBack<ItemViewPagerPersonDetailBinding>() {
-                      @Override
-                      public void onBind(final ItemViewPagerPersonDetailBinding itemBind) {
-                          itemBind.btnSubmit.setOnClickListener(new View.OnClickListener() {
-                              @Override
-                              public void onClick(View view) {
-                                Toast.makeText(JavaDemoActivity.this,
+               R.layout.item_view_pager_person_detail,
+               BR.person, new PagerCallBack<ItemViewPagerPersonDetailBinding>() {
+                   @Override
+                    public void onBind(final ItemViewPagerPersonDetailBinding itemBind) {
+                       itemBind.btnSubmit.setOnClickListener(new View.OnClickListener() {
+                          @Override
+                           public void onClick(View view) {
+                             Toast.makeText(JavaDemoActivity.this,
   	"Submit Button Clicked in the Person " + itemBind.getPerson().getName() +
   		" Page", Toast.LENGTH_LONG).show();
                               }
@@ -105,10 +105,12 @@
 
 * **set fragment pager adapter**
 ```java
-new EasyFragmentPagerAdapter(supportFragmentManager, arrayListOf(FragmentA(), FragmentB())).into(mBinding.viewPager);
+new EasyFragmentPagerAdapter(supportFragmentManager, 
+arrayListOf(FragmentA(), FragmentB())).into(mBinding.viewPager);
 ```
 
 * **set fragment state pager adapter**
 ```java
-new EasyFragmentStatePagerAdapter(supportFragmentManager, arrayListOf(FragmentA(), FragmentB())).into(mBinding.viewPager);
+new EasyFragmentStatePagerAdapter(supportFragmentManager, 
+arrayListOf(FragmentA(), FragmentB())).into(mBinding.viewPager);
 ```
