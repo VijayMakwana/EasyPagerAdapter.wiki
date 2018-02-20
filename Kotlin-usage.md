@@ -80,3 +80,17 @@
           .map<ImageModel>(R.layout.item_view_pager_image)
           .map<PersonDetail>(itemPersonType, BR.person)
   ```
+
+* **other functions**
+1. **pageTitle()**  want to add page title
+2. **pageWidth()**  want to change page width
+
+* **set fragment pager adapter**
+```
+ mBinding.viewPager.setEasyFragmentPagerAdapter(supportFragmentManager, arrayListOf(FragmentA(), FragmentB()))
+```
+
+* **set fragment state pager adapter**
+```
+ mBinding.viewPager.setEasyFragmentStatePagerAdapter(supportFragmentManager, arrayListOf(FragmentA(), FragmentB()))
+```
