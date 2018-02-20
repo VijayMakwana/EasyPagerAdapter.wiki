@@ -99,9 +99,9 @@
           .into(mBinding.viewPager);
   ```
 
-* **other functions**
-1. **pageTitle()**  want to add page title
-2. **pageWidth()**  want to change page width
+* **other methods**
+1. **pageTitle(pageTitleList)**  want to add page title
+2. **pageWidth(1.0F)**  want to change page width
 
 * **set fragment pager adapter**
 ```java
