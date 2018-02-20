@@ -22,8 +22,7 @@
   mBinding.viewPager.setEasyPagerAdapter(mImageList, BR.item)
           .map<ImageModel, ItemViewPagerImageBinding>(R.layout.item_view_pager_image)
 		  { itemBind ->
-              /**
-			  * here itemBind is your layout binding instance with
+			 /** here itemBind is your layout binding instance with
 			  * the help of you can get all the layout components
 			  */
               itemBind.textImage.setOnClickListener {
