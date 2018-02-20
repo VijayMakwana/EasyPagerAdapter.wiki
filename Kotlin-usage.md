@@ -21,10 +21,12 @@
 
   ```kotlin
   mBinding.viewPager.setEasyPagerAdapter(mImageList, BR.item)
-          .map<ImageModel, ItemViewPagerImageBinding>(R.layout.item_view_pager_image) { itemBind ->
-              // here itemBind is your layout binding instance with the help of you can get all the layout components
+          .map<ImageModel, ItemViewPagerImageBinding>(R.layout.item_view_pager_image)
+  { itemBind ->
+      // here itemBind is your layout binding instance                                     with the help of you can get all the layout components
               itemBind.textImage.setOnClickListener {
-                  Toast.makeText(this@KotlinDemoActivity, itemBind.item?.name, Toast.LENGTH_SHORT).show()
+                  Toast.makeText(this@KotlinDemoActivity,
+                    itemBind.item?.name, Toast.LENGTH_SHORT).show()
               }
           }
   ```
@@ -53,8 +55,8 @@
           .map<PersonDetail, ItemViewPagerPersonDetailBinding>(R.layout.item_view_pager_person_detail, BR.person)
           { itemBind ->
               itemBind.btnSubmit.setOnClickListener {
-                  Toast.makeText(this@KotlinDemoActivity,
-                          "Submit Button Clicked in the Person ${itemBind.person?.name} Page",
+             Toast.makeText(this@KotlinDemoActivity,
+              "Submit Button Clicked in the Person ${itemBind.person?.name} Page",
                           Toast.LENGTH_LONG).show()
               }
           }
@@ -66,7 +68,7 @@
   val itemPersonType = ItemType<ItemViewPagerPersonDetailBinding>(R.layout.item_view_pager_person_detail, { itemBind ->
       itemBind.btnSubmit.setOnClickListener {
           Toast.makeText(this@KotlinDemoActivity,
-                  "Submit Button Clicked in the Person ${itemBind.person?.name} Page",
+                  "Submit Button Clicked in the Person                      ${itemBind.person?.name} Page",
                   Toast.LENGTH_LONG).show()
       }
   })
