@@ -87,10 +87,12 @@
 
 * **set fragment pager adapter**
 ```
- mBinding.viewPager.setEasyFragmentPagerAdapter(supportFragmentManager, arrayListOf(FragmentA(), FragmentB()))
+ mBinding.viewPager.setEasyFragmentPagerAdapter
+(supportFragmentManager, arrayListOf(FragmentA(), FragmentB()))
 ```
 
 * **set fragment state pager adapter**
 ```
- mBinding.viewPager.setEasyFragmentStatePagerAdapter(supportFragmentManager, arrayListOf(FragmentA(), FragmentB()))
+ mBinding.viewPager.setEasyFragmentStatePagerAdapter
+(supportFragmentManager, arrayListOf(FragmentA(), FragmentB()))
 ```
