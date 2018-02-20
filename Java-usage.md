@@ -10,9 +10,10 @@
 
 * **if need onClicks**
 
-  ```kotlin
+  ```java
   new EasyPagerAdapter(mImageList, BR.item)
-          .map(ImageModel.class, R.layout.item_view_pager_image, new PagerCallBack<ItemViewPagerImageBinding>() {
+          .map(ImageModel.class, R.layout.item_view_pager_image, 
+		  new PagerCallBack<ItemViewPagerImageBinding>() {
               @Override
               public void onBind(final ItemViewPagerImageBinding itemBind) {
                   itemBind.textImage.setOnClickListener(new View.OnClickListener() {
@@ -76,7 +77,8 @@
 
   ```java
   ItemType<ItemViewPagerPersonDetailBinding> itemPersonType = new ItemType<>
-          (R.layout.item_view_pager_person_detail, new PagerCallBack<ItemViewPagerPersonDetailBinding>() {
+          (R.layout.item_view_pager_person_detail, 
+		  new PagerCallBack<ItemViewPagerPersonDetailBinding>() {
               @Override
               public void onBind(final ItemViewPagerPersonDetailBinding itemBind) {
                   itemBind.btnSubmit.setOnClickListener(new View.OnClickListener() {
